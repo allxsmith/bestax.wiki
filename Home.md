@@ -1,4 +1,4 @@
-# Besteck
+# Bestack
 
 Welcome to the bestack wiki!
 
