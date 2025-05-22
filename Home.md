@@ -1,6 +1,6 @@
-# Bestack
+# Bestax
 
-Welcome to the bestack wiki!
+Welcome to the bestax wiki!
 
 A lightweight, accessible, and customizable React component library for building modern UI with the Bulma CSS Framework.
 
@@ -9,9 +9,9 @@ A lightweight, accessible, and customizable React component library for building
 
 ## Quick Start
 ```bash
-npm install Besteck
+npm install bestax
 
-import { Button } from 'Besteck ';
+import { Button } from 'bestax';
 
 function App() {
   return <Button>Click Me</Button>;
