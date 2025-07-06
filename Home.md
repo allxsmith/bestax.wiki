@@ -1,19 +1,115 @@
-# Bestax
+# Welcome to bestax-bulma
 
-Welcome to the bestax wiki!
+bestax-bulma is a modern, flexible React component library built with [Bulma](https://bulma.io/) and TypeScript. This wiki will help you get started, highlight key features, and provide links to more documentation and examples.
 
-A lightweight, accessible, and customizable React component library for building modern UI with the Bulma CSS Framework.
+---
 
-[![npm version](https://img.shields.io/npm/v/my-component-library)](https://www.npmjs.com/package/my-component-library)
-[![Build Status](https://github.com/username/my-component-library/actions/workflows/ci.yml/badge.svg)](https://github.com/username/my-component-library/actions)
+## 🚀 Getting Started
 
-## Quick Start
+### 1. Install the package
+
 ```bash
-npm install bestax
+npm install @allxsmith/bestax-bulma
+# or
+yarn add @allxsmith/bestax-bulma
+```
 
-import { Button } from 'bestax';
+### 2. Import Bulma CSS
+
+Be sure to include Bulma’s CSS in your project. The easiest way is to import it at the top of your entry JS/TS file:
+
+```js
+import 'bulma/css/bulma.min.css';
+```
+
+Or add it via CDN in your HTML:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+```
+
+### 3. (Optional) Add an Icon Library
+
+Many components work well with icons. We recommend [Font Awesome](https://fontawesome.com/) or [react-icons](https://react-icons.github.io/react-icons/):
+
+```bash
+npm install @fortawesome/fontawesome-free
+# or
+npm install react-icons
+```
+
+Import and use icons as needed in your components.
+
+### 4. Quick Example
+
+Here’s how to use the `Button` component:
+
+```tsx
+import React from "react";
+import { Button } from "@allxsmith/bestax-bulma";
+import 'bulma/css/bulma.min.css';
 
 function App() {
-  return <Button>Click Me</Button>;
+  return (
+    <div>
+      <Button color="primary" onClick={() => alert('Clicked!')}>
+        Click Me
+      </Button>
+    </div>
+  );
 }
 
+export default App;
+```
+
+---
+
+## 💎 Why Choose bestax-bulma?
+
+- **Supports the latest Bulma v1.x**  
+  Most React Bulma libraries are stuck on Bulma 0.9.4 — bestax-bulma is built for the future.
+- **Zero external dependencies**  
+  Clean install, smaller bundle, and fewer codeql security issues.
+- **99% unit test coverage**  
+  Rigorously tested for reliability and stability.
+- **100% TypeScript**  
+  Full type safety for you and your team.
+- **Active developer support**  
+  Issues? Questions? PRs? Get fast responses and real improvements.
+
+---
+
+## 📚 Documentation
+
+**For full documentation, guides, and best practices, please use our Docusaurus site:**
+
+👉 [https://bestax.cc](https://bestax.cc)
+
+> **Always refer to the Docusaurus docs first!**  
+> It’s the most complete and up-to-date source for everything bestax-bulma.
+
+---
+
+## 📖 Storybook
+
+Explore live, interactive component examples in our Storybook:
+
+👉 [https://bestax.css](https://bestax.css)
+
+---
+
+## 🙏 Special Thanks
+
+### [Bulma](https://github.com/jgthms/bulma)
+
+bestax-bulma is built on top of the incredible [@jgthms/bulma](https://github.com/jgthms/bulma) CSS framework.
+
+**Special thanks to [Jeremy Thomas](https://github.com/jgthms) for creating such an awesome CSS framework and for continually inspiring the open-source community!**
+
+If you find Bulma useful, please consider [sponsoring Jeremy Thomas](https://github.com/sponsors/jgthms) to support the continued development of Bulma.
+
+---
+
+## License
+
+MIT
